@@ -166,6 +166,7 @@ The script automatically loads these instruction files:
 - `AI_AGENT_JIRA_INSTRUCTIONS.md` - JIRA integration  
 - `AI_AGENT_HOW_TO_WORK_TICKETS.md` - Development workflow
 - `AI_AGENT_KNOWLEDGE_GRAPH.md` - Knowledge graph building
+- `AI_AGENT_BUCK2_AUTH_TOKENS.md` - Buck2 auth token flow
 
 ### Running the Script
 
@@ -508,6 +509,7 @@ Detailed documentation for each component:
 - 🔧 [**Creating Tickets**](./AI_AGENT_HOW_TO_CREATE_TICKETS.md) - Ticket creation guidelines
 - 💻 [**Working Tickets**](./AI_AGENT_HOW_TO_WORK_TICKETS.md) - Development workflow
 - 🐙 [**GitHub CLI Guide**](./AI_AGENT_GITHUB_CLI_INSTRUCTIONS.md) - GitHub operations
+- 🔑 [**Buck2 Auth Tokens**](./AI_AGENT_BUCK2_AUTH_TOKENS.md) - How a Buck2 build handles auth tokens
 
 ---
 

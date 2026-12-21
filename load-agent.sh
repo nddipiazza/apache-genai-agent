@@ -21,6 +21,7 @@ Read these instruction files in this directory to understand your role:
 - AI_AGENT_JIRA_INSTRUCTIONS.md
 - AI_AGENT_HOW_TO_WORK_TICKETS.md
 - AI_AGENT_KNOWLEDGE_GRAPH.md
+- AI_AGENT_BUCK2_AUTH_TOKENS.md
 
 Prerequisites:
 1. JIRA token: pass jira/token
